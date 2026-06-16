@@ -23,10 +23,6 @@ This project analyzes PhonePe payment transactions, user behavior, and service p
 - Data Modeling
 - Data Visualization
 
-## Dashboard Screenshot
-
-![Dashboard](dashboard.png)
-
 ## Business Insights
 1. Digital payments are steadily increasing.
 2. Loan services dominate transaction value.
